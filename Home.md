@@ -13,5 +13,3 @@
 - [Configuration](Configuration)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](Changelog)
-
-*© 2025 Philipp Hartung. AES67 Stream Monitor is released under the MIT License.*  
