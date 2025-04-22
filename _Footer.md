@@ -1,1 +1,1 @@
-© 2025 Philipp Hartung. AES67 Stream Monitor is released under the MIT License.
+© 2025 [Philipp Hartung](https://phlhar.com/). AES67 Stream Monitor is released under the [MIT License](https://github.com/philhartung/aes67-monitor/blob/main/LICENSE).
