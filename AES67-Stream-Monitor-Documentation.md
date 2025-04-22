@@ -1,5 +1,3 @@
-# AES67 Stream Monitor Documentation
-
 > ⚠️ Documentation is currently under work and not yet complete
 
 ## Introduction
