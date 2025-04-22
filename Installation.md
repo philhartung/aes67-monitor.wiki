@@ -1,3 +1,2 @@
-# Installation
 > ⚠️ Documentation is currently under work and not yet complete
 ...
