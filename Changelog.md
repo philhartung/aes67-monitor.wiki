@@ -3,10 +3,9 @@
 
 ### Changes
  - New Vue Frontend and major refactoring in [#10](https://github.com/philhartung/aes67-monitor/pull/10)
- - Settings are now persistent
+ - Settings are saved persistent between restarts
  - Support for redundant streams [#8](https://github.com/philhartung/aes67-monitor/issues/8)
  - A lot of bug fixes ([#17](https://github.com/philhartung/aes67-monitor/issues/17), [#18](https://github.com/philhartung/aes67-monitor/issues/18) and more)
-
 
 ## [Release 0.2.0](https://github.com/philhartung/aes67-monitor/releases/tag/v0.2.0)
 First Release. Now considered "legacy" version.
